@@ -47,8 +47,8 @@
     </pluginRepositories>
 
     <properties>
-        <credentials.version>1.7.3</credentials.version>
-        <paho.version>1.0.2</paho.version>
+        <credentials.version>1371.1373.v4eb_fa_b_7161e9</credentials.version>
+        <paho.version>1.2.1</paho.version>
     </properties>
 
     <dependencies>
